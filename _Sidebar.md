@@ -13,10 +13,8 @@
 - [[10 常见问题与故障排查]]
 - [[11 导入与导出]]
 
-**开发文档**（源码仓 `docs/`）
+**更多说明**
 
 - [界面与功能](https://github.com/cswhrdf/ArchiveManagement/blob/dev/docs/features.md)
 - [游戏库](https://github.com/cswhrdf/ArchiveManagement/blob/dev/docs/library.md)
 - [平台支持](https://github.com/cswhrdf/ArchiveManagement/blob/dev/docs/platforms.md)
-- [测试体系](https://github.com/cswhrdf/ArchiveManagement/blob/dev/docs/testing.md)
-- [打包发布](https://github.com/cswhrdf/ArchiveManagement/blob/dev/docs/development.md)
